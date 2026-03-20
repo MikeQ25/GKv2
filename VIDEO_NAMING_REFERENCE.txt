@@ -1,0 +1,391 @@
+# VIDEO NAMING REFERENCE — Elite GK Programme
+# ─────────────────────────────────────────────────────────────────
+# Drop video files into the /videos/ folder inside the PWA package.
+# Name each file after the exercise ID shown below.
+#
+# SUPPORTED FORMATS (in priority order):
+#   1. MP4  (H.264)  — recommended, works on all devices
+#   2. WebM (VP9)    — smaller files, great on Android/Chrome
+#   3. MOV           — iPhone native recordings, works on Safari
+#
+# EXAMPLES:
+#   str1.mp4     Trap Bar Deadlift (MP4)
+#   mob3.webm    Neck Lateral Tilt (WebM)
+#   bac6.mov     Barbell Bent-Over Row (iPhone recording)
+#
+# FILE SIZE TIPS:
+#   Keep videos under 20MB for fast mobile loading.
+#   Aim for 720p, 30fps, 10-30 seconds.
+#   To convert MOV→MP4: use HandBrake (free) or ffmpeg.
+#   To compress: use Handbrake preset 'Fast 720p30'.
+#
+# HOW THE APP CHOOSES WHICH VIDEO TO SHOW:
+#   Priority 1: Video recorded from the phone (stored in app)
+#   Priority 2: Video from this /videos/ folder (MP4 checked first,
+#               then WebM, then MOV — first match wins)
+#   Priority 3: Grey placeholder
+#
+# TOTAL EXERCISES: 277
+# ─────────────────────────────────────────────────────────────────
+
+
+── MOBILITY (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   mob1            mob1.mp4  /  mob1.webm              Neck — Side Rotation
+   mob2            mob2.mp4  /  mob2.webm              Neck — Flexion & Extension
+   mob3            mob3.mp4  /  mob3.webm              Neck — Lateral Tilt
+   mob4            mob4.mp4  /  mob4.webm              Shoulder Circles
+   mob5            mob5.mp4  /  mob5.webm              Fist & Wrist Extension
+   mob6            mob6.mp4  /  mob6.webm              Wrist Rotations — Interlaced
+   mob7            mob7.mp4  /  mob7.webm              Elbow Circles
+   mob8            mob8.mp4  /  mob8.webm              Arm Circles — Full Shoulder ROM
+   mob9            mob9.mp4  /  mob9.webm              Ankle Circles
+   mob10           mob10.mp4  /  mob10.webm            Knee Circles — Small Amplitude
+   mob11           mob11.mp4  /  mob11.webm            Deep Squat — Holding Support
+   mob12           mob12.mp4  /  mob12.webm            Hip Circles — Hula Hoop
+   mob13           mob13.mp4  /  mob13.webm            Spine Flexion & Extension
+   mob14           mob14.mp4  /  mob14.webm            Spine Rotation — Seated
+
+── STRENGTH (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   trapbar         trapbar.mp4  /  trapbar.webm        Trap Bar Deadlift
+   bsquat          bsquat.mp4  /  bsquat.webm          Bulgarian Split Squat
+   rdl             rdl.mp4  /  rdl.webm                Romanian Deadlift (RDL)
+   nordic          nordic.mp4  /  nordic.webm          Nordic Hamstring Curl
+   hipthrust       hipthrust.mp4  /  hipthrust.webm    Hip Thrust (Barbell)
+   copenhag        copenhag.mp4  /  copenhag.webm      Copenhagen Adductor Press
+   woodchop        woodchop.mp4  /  woodchop.webm      Cable Woodchop High-to-Low
+   gobletsq        gobletsq.mp4  /  gobletsq.webm      Goblet / Front Squat
+   cossack         cossack.mp4  /  cossack.webm        Lateral Lunge / Cossack Squat
+   slrdl           slrdl.mp4  /  slrdl.webm            Single-Leg RDL
+   landrow         landrow.mp4  /  landrow.webm        Landmine Row
+   floorpress      floorpress.mp4  /  floorpress.webm  Dumbbell Floor Press
+   facepull        facepull.mp4  /  facepull.webm      Cable Face Pull
+   pullup          pullup.mp4  /  pullup.webm          Weighted Pull-Up
+   pallof          pallof.mp4  /  pallof.webm          Pallof Press
+   deadbug         deadbug.mp4  /  deadbug.webm        Dead Bug
+
+── ISOMETRICS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   pinpull         pinpull.mp4  /  pinpull.webm        Barbell Pin Pull (O1)
+   isosquat        isosquat.mp4  /  isosquat.webm      ISO Squat Against Pins (O2)
+   rcwall          rcwall.mp4  /  rcwall.webm          Rotator Cuff Wall Press (O3)
+   lateralstick    lateralstick.mp4  /  lateralstick.webm Lateral Bound + Stick (R1)
+   droplanding     droplanding.mp4  /  droplanding.webm Drop Landing Hold (R2)
+   catchstick      catchstick.mp4  /  catchstick.webm  Catch + Stick Med Ball (R3)
+   wallsit         wallsit.mp4  /  wallsit.webm        Wall Sit — Single Leg
+
+── PLYOMETRICS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   anklehops       anklehops.mp4  /  anklehops.webm    Ankle Hops — Double Leg
+   anklehops1      anklehops1.mp4  /  anklehops1.webm  Ankle Hops — Single Leg
+   broadjump       broadjump.mp4  /  broadjump.webm    Broad Jump — Standing
+   vertjump        vertjump.mp4  /  vertjump.webm      Standing Vertical Jump
+   boxjump         boxjump.mp4  /  boxjump.webm        Box Jump — Step Down
+   lateralbound    lateralbound.mp4  /  lateralbound.webm Lateral Bound + Stick
+   splitjump       splitjump.mp4  /  splitjump.webm    Split Jump
+   hurdlehop       hurdlehop.mp4  /  hurdlehop.webm    Hurdle Hop — Double Leg
+   depthdrop       depthdrop.mp4  /  depthdrop.webm    Depth Drop → Broad Jump
+   mbchest         mbchest.mp4  /  mbchest.webm        Med Ball Chest Pass — Wall
+   mbslam          mbslam.mp4  /  mbslam.webm          Med Ball Overhead Slam
+   mbrot           mbrot.mp4  /  mbrot.webm            Rotational Med Ball Throw
+   depthjump       depthjump.mp4  /  depthjump.webm    Depth Jump
+   depthlat        depthlat.mp4  /  depthlat.webm      Depth Jump → Lateral Bound
+   mbdrop          mbdrop.mp4  /  mbdrop.webm          Med Ball Drop Catch
+
+── CNS-F (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   pronesprint     pronesprint.mp4  /  pronesprint.webm Prone Sprint Starts — Audio
+   backline_wave   backline_wave.mp4  /  backline_wave.webm Loaded Back-Line Wave
+   mirror          mirror.mp4  /  mirror.webm          Partner Mirror Drill
+   latband         latband.mp4  /  latband.webm        Lateral Band Resisted Bound
+   rotcatch        rotcatch.mp4  /  rotcatch.webm      Rotational Catch and Throw
+   blindbal        blindbal.mp4  /  blindbal.webm      Blindfolded Rotation Balance
+   perturbation    perturbation.mp4  /  perturbation.webm Perturbation Training
+   nba_drill       nba_drill.mp4  /  nba_drill.webm    NBA Defensive Slide to Intercept
+   nhl_drill       nhl_drill.mp4  /  nhl_drill.webm    NHL Paddle-Down Recovery
+   vb_drill        vb_drill.mp4  /  vb_drill.webm      Volleyball Jump-Set Circuit
+   nfl_drill       nfl_drill.mp4  /  nfl_drill.webm    NFL Backpedal → Sprint → Aerial Claim
+   fullchain       fullchain.mp4  /  fullchain.webm    Full-Chain Wave
+
+── RUNNING & COD (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   walldrives      walldrives.mp4  /  walldrives.webm  Wall Drive Acceleration
+   fallstart       fallstart.mp4  /  fallstart.webm    Falling Start Sprints
+   resistsprint    resistsprint.mp4  /  resistsprint.webm Resisted Band Sprints
+   wickets         wickets.mp4  /  wickets.webm        Wicket Runs
+   partnerchase    partnerchase.mp4  /  partnerchase.webm Partner Chase — Reaction Start
+   threestop       threestop.mp4  /  threestop.webm    Three-Step Stop
+   sprintback      sprintback.mp4  /  sprintback.webm  Sprint to Backpedal
+   lcut            lcut.mp4  /  lcut.webm              L-Cut
+   proagility      proagility.mp4  /  proagility.webm  Pro Agility 5-10-5
+   compass         compass.mp4  /  compass.webm        Compass Drill
+   mirrorchase     mirrorchase.mp4  /  mirrorchase.webm Reactive Mirror Chase
+   gkangle         gkangle.mp4  /  gkangle.webm        Goalkeeper Angle Sprint
+   posttopost      posttopost.mp4  /  posttopost.webm  Post-to-Post Sprint to Set
+
+── MARINOVICH (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   mar1            mar1.mp4  /  mar1.webm              Physioball Wall Squat with Catch
+   mar2            mar2.mp4  /  mar2.webm              Single-Leg Physioball Hip Hinge with Band
+   mar3            mar3.mp4  /  mar3.webm              Barefoot PVC Pipe Balance
+   mar4            mar4.mp4  /  mar4.webm              Physioball Push-Up with Arm Lift
+   mar5            mar5.mp4  /  mar5.webm              Balance Disc Squat to Overhead Press with Rotation
+   mar6            mar6.mp4  /  mar6.webm              Reactive Drop and Catch on Balance Disc
+   mar7            mar7.mp4  /  mar7.webm              Isokinetic Unstable Row (TRX + Physioball)
+   mar8            mar8.mp4  /  mar8.webm              Living Set Wall Ball Squat
+   mar9            mar9.mp4  /  mar9.webm              Barefoot Multi-Directional Perturbation
+   mar10           mar10.mp4  /  mar10.webm            Physioball Lateral Roll with Hip Extension
+   mar11           mar11.mp4  /  mar11.webm            Blindfolded Single-Leg Squat with Tactile Cue
+   mar12           mar12.mp4  /  mar12.webm            Multi-Plane Medicine Ball Pass on Balance Disc
+   mar13           mar13.mp4  /  mar13.webm            Reactive Foot-Fire to Direction Change
+   mar14           mar14.mp4  /  mar14.webm            Cognitive Load Balance Challenge
+   mar15           mar15.mp4  /  mar15.webm            Progressive Instability Push-Up Circuit
+   mar16           mar16.mp4  /  mar16.webm            Sensorimotor Relay Circuit
+   mar17           mar17.mp4  /  mar17.webm            Isokinetic Ankle Inversion/Eversion on Balance Disc
+   mar18           mar18.mp4  /  mar18.webm            Fire and Relax — Rapid Tension Switching
+   mar19           mar19.mp4  /  mar19.webm            Dynamic Visual Acuity Training
+   mar20           mar20.mp4  /  mar20.webm            Single-Leg Physioball Squat with Visual Disruption
+
+── VERKHOSHANSKY (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   ver1            ver1.mp4  /  ver1.webm              Depth Jump — Arms Behind Back
+   ver2            ver2.mp4  /  ver2.webm              Depth Jump to Lateral Sprint — Called Direction
+   ver3            ver3.mp4  /  ver3.webm              Conjugate Contrast — Heavy Squat to Depth Jump
+   ver4            ver4.mp4  /  ver4.webm              Shock Push-Up Drop
+   ver5            ver5.mp4  /  ver5.webm              Bounding — Minimal Ground Contact
+   ver6            ver6.mp4  /  ver6.webm              Barbell Jump Squat — Dynamic Effort
+   ver7            ver7.mp4  /  ver7.webm              Kettlebell Jump — Vertical
+   ver8            ver8.mp4  /  ver8.webm              Single-Leg Shock Bounce
+   ver9            ver9.mp4  /  ver9.webm              Medicine Ball Wall Rebound — Upper Body Shock
+   ver10           ver10.mp4  /  ver10.webm            Hurdle Depth Jump Sequence
+   ver11           ver11.mp4  /  ver11.webm            Eccentric Shock Load — Box Drop Hold
+   ver12           ver12.mp4  /  ver12.webm            Complex Method — Eccentric to Explosive Pair A
+   ver13           ver13.mp4  /  ver13.webm            Complex Method — Eccentric to Explosive Pair B
+   ver14           ver14.mp4  /  ver14.webm            Stimulation Method — Tendon Pre-Activation
+   ver15           ver15.mp4  /  ver15.webm            Active Rest Protocol
+   ver16           ver16.mp4  /  ver16.webm            Reactive Strength Index Measurement Session
+   ver17           ver17.mp4  /  ver17.webm            Block A — Conjugate Volume Accumulation
+   ver18           ver18.mp4  /  ver18.webm            Block B — Speed-Strength Conversion
+   ver19           ver19.mp4  /  ver19.webm            Block C — Maximum Power Expression
+   ver20           ver20.mp4  /  ver20.webm            Shock Method Clap Push-Up — Double Clap
+
+── OUTDOOR (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   out1            out1.mp4  /  out1.webm              Hill Sprint — 15m Acceleration
+   out2            out2.mp4  /  out2.webm              Hill Sprint — 30m Drive Phase
+   out3            out3.mp4  /  out3.webm              Full Hill Sprint — 20–25 sec Max Effort
+   out4            out4.mp4  /  out4.webm              Hill Lateral Shuffle Cut to Sprint
+   out5            out5.mp4  /  out5.webm              Uphill Double-Leg Bounding
+   out6            out6.mp4  /  out6.webm              Uphill Single-Leg Hops
+   out7            out7.mp4  /  out7.webm              Hill COD L-Cut
+   out8            out8.mp4  /  out8.webm              Hill Backpedal to Forward Sprint
+   out9            out9.mp4  /  out9.webm              Stair Sprint — Single Step
+   out10           out10.mp4  /  out10.webm            Stair Double-Step Power Bounds
+   out11           out11.mp4  /  out11.webm            Stair Triple-Step Explosive Jumps
+   out12           out12.mp4  /  out12.webm            Stair Single-Leg Hops
+   out13           out13.mp4  /  out13.webm            Stair Lateral Shuffle Down
+   out14           out14.mp4  /  out14.webm            Stair Partner Reaction Shuffle
+   out15           out15.mp4  /  out15.webm            Stair Countdown Descending Bounds
+   out16           out16.mp4  /  out16.webm            Combined Hill + Stair Complex
+   out17           out17.mp4  /  out17.webm            Hill Uphill Skipping — Maximum Height
+   out18           out18.mp4  /  out18.webm            Hill Resisted Sprint with Band
+   out19           out19.mp4  /  out19.webm            Stair Box Jump Simulation — 4-Step Landing
+   out20           out20.mp4  /  out20.webm            Hill Sprint — Acceleration from Prone Position
+
+── LEGS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   leg1            leg1.mp4  /  leg1.webm              Three-Position Calf Raise
+   leg2            leg2.mp4  /  leg2.webm              Nordic Curl — Three-Angle Isometric Protocol
+   leg3            leg3.mp4  /  leg3.webm              Slow Eccentric Step Down
+   leg4            leg4.mp4  /  leg4.webm              Wall Tibialis Raise
+   leg5            leg5.mp4  /  leg5.webm              Bulgarian Split Squat with Heel Elevation
+   leg6            leg6.mp4  /  leg6.webm              Leg Press
+   leg7            leg7.mp4  /  leg7.webm              Walking Lunge with Dumbbells
+   leg8            leg8.mp4  /  leg8.webm              Leg Curl (Machine)
+   leg9            leg9.mp4  /  leg9.webm              Box Step-Up
+   leg10           leg10.mp4  /  leg10.webm            Seated Calf Raise
+
+── KETTLEBELL (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   ket1            ket1.mp4  /  ket1.webm              Kettlebell Swing — Three Variation Sequence
+   ket2            ket2.mp4  /  ket2.webm              Turkish Get-Up
+   ket3            ket3.mp4  /  ket3.webm              Kettlebell Goblet Squat — Loaded Pause
+   ket4            ket4.mp4  /  ket4.webm              Kettlebell Lateral Lunge to Press
+   ket5            ket5.mp4  /  ket5.webm              Kettlebell Windmill
+   ket6            ket6.mp4  /  ket6.webm              Kettlebell Clean and Press
+   ket7            ket7.mp4  /  ket7.webm              Kettlebell Goblet Squat
+   ket8            ket8.mp4  /  ket8.webm              Kettlebell Halo
+   ket9            ket9.mp4  /  ket9.webm              Kettlebell Figure-8
+   ket10           ket10.mp4  /  ket10.webm            Kettlebell Suitcase Deadlift
+
+── CHEST (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   che1            che1.mp4  /  che1.webm              Ring Push-Up — Full Range
+   che2            che2.mp4  /  che2.webm              Incline Dumbbell Press — Scapular Protraction Emphasis
+   che3            che3.mp4  /  che3.webm              Cable Fly — Standing Single Arm
+   che4            che4.mp4  /  che4.webm              Explosive Push-Up with Maximum Height
+   che5            che5.mp4  /  che5.webm              Incline Dumbbell Press
+   che6            che6.mp4  /  che6.webm              Cable Fly
+   che7            che7.mp4  /  che7.webm              Dips (Chest Focus)
+   che8            che8.mp4  /  che8.webm              Single-Arm Landmine Press
+   che9            che9.mp4  /  che9.webm              Tempo Push-Up
+
+── TRICEPS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   tri1            tri1.mp4  /  tri1.webm              Close-Grip Floor Press
+   tri2            tri2.mp4  /  tri2.webm              Tricep Dip — Controlled Eccentric
+   tri3            tri3.mp4  /  tri3.webm              Overhead Cable Tricep Extension — Stretch Position
+   tri4            tri4.mp4  /  tri4.webm              Close-Grip Bench Press
+   tri5            tri5.mp4  /  tri5.webm              Overhead Tricep Extension (EZ Bar)
+   tri6            tri6.mp4  /  tri6.webm              Tricep Pushdown (Rope)
+   tri7            tri7.mp4  /  tri7.webm              Single-Arm Overhead Extension
+   tri8            tri8.mp4  /  tri8.webm              Skull Crusher
+   tri9            tri9.mp4  /  tri9.webm              Tricep Dip (Bench)
+   tri10           tri10.mp4  /  tri10.webm            Tate Press
+   tri11           tri11.mp4  /  tri11.webm            Diamond Push-Up
+
+── BICEPS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   bic1            bic1.mp4  /  bic1.webm              Neutral-Grip Curl with Supination
+   bic2            bic2.mp4  /  bic2.webm              Incline Dumbbell Curl
+   bic3            bic3.mp4  /  bic3.webm              Isometric Curl Hold — Three Angles
+   bic4            bic4.mp4  /  bic4.webm              Barbell Curl
+   bic5            bic5.mp4  /  bic5.webm              Hammer Curl
+   bic6            bic6.mp4  /  bic6.webm              Incline Dumbbell Curl
+   bic7            bic7.mp4  /  bic7.webm              Concentration Curl
+   bic8            bic8.mp4  /  bic8.webm              Cable Curl
+   bic9            bic9.mp4  /  bic9.webm              Zottman Curl
+   bic10           bic10.mp4  /  bic10.webm            EZ Bar Preacher Curl
+   bic11           bic11.mp4  /  bic11.webm            Cross-Body Hammer Curl
+
+── BACK & TRAPS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   bac1            bac1.mp4  /  bac1.webm              Dead Hang Scapular Pull-Up
+   bac2            bac2.mp4  /  bac2.webm              Meadows Row
+   bac3            bac3.mp4  /  bac3.webm              Face Pull — Double Bicep Finish
+   bac4            bac4.mp4  /  bac4.webm              Trap Bar Shrug with Hold
+   bac5            bac5.mp4  /  bac5.webm              Band Pull-Apart — Horizontal and Y-Raise
+   bac6            bac6.mp4  /  bac6.webm              Barbell Bent-Over Row
+   bac7            bac7.mp4  /  bac7.webm              Single-Arm Dumbbell Row
+   bac8            bac8.mp4  /  bac8.webm              Trap Bar Shrug
+   bac9            bac9.mp4  /  bac9.webm              Chest-Supported Dumbbell Row
+   bac10           bac10.mp4  /  bac10.webm            Rack Pull
+
+── ABS & CORE (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   abs1            abs1.mp4  /  abs1.webm              Dead Bug — Three-Level Progression
+   abs2            abs2.mp4  /  abs2.webm              Copenhagen Plank
+   abs3            abs3.mp4  /  abs3.webm              Stir the Pot — Physioball
+   abs4            abs4.mp4  /  abs4.webm              Landmine Anti-Rotation Press
+   abs5            abs5.mp4  /  abs5.webm              Hanging Knee Raise with Rotation
+   abs6            abs6.mp4  /  abs6.webm              Hollow Body Hold — Progression Series
+   abs7            abs7.mp4  /  abs7.webm              Cable Rotation with Squat
+
+── REFLEXES (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   ref1            ref1.mp4  /  ref1.webm              Boxing Reflex Ball — Basic Tracking
+   ref2            ref2.mp4  /  ref2.webm              Boxing Reflex Ball — Bilateral Alternating Hands
+   ref3            ref3.mp4  /  ref3.webm              Boxing Reflex Ball — Eyes Closed Anticipation
+   ref4            ref4.mp4  /  ref4.webm              Boxing Reflex Ball — Goalkeeper Dive Pattern
+   ref5            ref5.mp4  /  ref5.webm              Balance Disc — Reactive Ball Catch
+   ref6            ref6.mp4  /  ref6.webm              Balance Disc — Dual Ball Tracking
+   ref7            ref7.mp4  /  ref7.webm              Balance Disc — Partner Push and Catch
+   ref8            ref8.mp4  /  ref8.webm              Tennis Ball Drop Reaction — Standard
+   ref9            ref9.mp4  /  ref9.webm              Tennis Ball Drop Reaction — Turned Back
+   ref10           ref10.mp4  /  ref10.webm            Stroboscopic Training — Strobe Glasses Drill
+   ref11           ref11.mp4  /  ref11.webm            Peripheral Vision Reaction — Cone Tap
+   ref12           ref12.mp4  /  ref12.webm            Peripheral Vision — Throw and Count
+   ref13           ref13.mp4  /  ref13.webm            Auditory Reaction Sprint
+   ref14           ref14.mp4  /  ref14.webm            Contact Reflex — Ball Against Wall
+   ref15           ref15.mp4  /  ref15.webm            Multi-Ball Juggling — Reaction Integration
+   ref16           ref16.mp4  /  ref16.webm            Pre-Programmed Response — Set and React
+   ref17           ref17.mp4  /  ref17.webm            Random Light Reaction — BlazePod or Torch
+   ref18           ref18.mp4  /  ref18.webm            Anticipation Training — Video Pattern Recognition
+   ref19           ref19.mp4  /  ref19.webm            Reactive Footwork — Random Cone Pattern
+   ref20           ref20.mp4  /  ref20.webm            Catch-Throw-Move Integration Circuit
+
+── HOCKEY GK (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   hky1            hky1.mp4  /  hky1.webm              Butterfly Drop and Recovery
+   hky2            hky2.mp4  /  hky2.webm              Butterfly Push — Lateral Slide
+   hky3            hky3.mp4  /  hky3.webm              RVH Position Hold — Reverse Vertical H
+   hky4            hky4.mp4  /  hky4.webm              Low Shuffle — Hip Height Sustained
+   hky5            hky5.mp4  /  hky5.webm              Low Hip Shuffle with Reaction
+   hky6            hky6.mp4  /  hky6.webm              Explosive Rise from Butterfly
+   hky7            hky7.mp4  /  hky7.webm              Sustained Squat Series — Hockey Wall Sit
+   hky8            hky8.mp4  /  hky8.webm              Lateral Bound from Low Position
+   hky9            hky9.mp4  /  hky9.webm              Hip External Rotation Strength — Clamshell Hockey Load
+   hky10           hky10.mp4  /  hky10.webm            T-Push — Butterfly to Standing to Butterfly
+   hky11           hky11.mp4  /  hky11.webm            Adductor Rock — Low Position Mobility
+   hky12           hky12.mp4  /  hky12.webm            One-Knee Down Save Simulation
+   hky13           hky13.mp4  /  hky13.webm            Low Crouch Sprint Start
+   hky14           hky14.mp4  /  hky14.webm            Sustained Butterfly Series
+   hky15           hky15.mp4  /  hky15.webm            Low Hip Ball Handling Circuit
+
+── SHOULDERS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   sho1            sho1.mp4  /  sho1.webm              Dumbbell Lateral Raise — Three-Position
+   sho2            sho2.mp4  /  sho2.webm              Arnold Press
+   sho3            sho3.mp4  /  sho3.webm              Dumbbell Overhead Press — Neutral Grip
+   sho4            sho4.mp4  /  sho4.webm              Band Pull-Apart — Posterior Deltoid Emphasis
+   sho5            sho5.mp4  /  sho5.webm              Single-Arm Cable Throw Simulation
+   sho6            sho6.mp4  /  sho6.webm              Face Pull — High Angle
+   sho7            sho7.mp4  /  sho7.webm              Cuban Press — Rotator Cuff Strengthening
+   sho8            sho8.mp4  /  sho8.webm              Landmine Press — Single Arm
+   sho9            sho9.mp4  /  sho9.webm              Landmine Lateral Raise
+   sho10           sho10.mp4  /  sho10.webm            Seated Arnold Press
+
+── WARM-UP (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   wrm1            wrm1.mp4  /  wrm1.webm              Jumping Jacks
+   wrm2            wrm2.mp4  /  wrm2.webm              High Knees — Running in Place
+   wrm3            wrm3.mp4  /  wrm3.webm              Skipping — Two-Foot Jump Rope (No Rope)
+   wrm4            wrm4.mp4  /  wrm4.webm              Walking Hip Circles
+   wrm5            wrm5.mp4  /  wrm5.webm              Leg Swings — Forward and Back
+   wrm6            wrm6.mp4  /  wrm6.webm              Leg Swings — Lateral
+   wrm7            wrm7.mp4  /  wrm7.webm              Thoracic Rotation with Arm Reach
+   wrm8            wrm8.mp4  /  wrm8.webm              Glute Bridge with March
+   wrm9            wrm9.mp4  /  wrm9.webm              Band Clamshell — Hip External Rotation Activation
+   wrm10           wrm10.mp4  /  wrm10.webm            Dead Bug — Core Activation
+   wrm11           wrm11.mp4  /  wrm11.webm            Scapular Wall Slide
+   wrm12           wrm12.mp4  /  wrm12.webm            Single-Leg Balance with Arm Reach
+   wrm13           wrm13.mp4  /  wrm13.webm            Ankle Hops — Neural Priming
+   wrm14           wrm14.mp4  /  wrm14.webm            A-Skip — Acceleration Mechanics Primer
+   wrm15           wrm15.mp4  /  wrm15.webm            Drop Landing Hold — CNS Primer
+
+── RESISTANCE BANDS (────────────────────────────────────────)
+   ID              FILENAME EXAMPLES                   EXERCISE NAME
+   ────────────── ────────────────────────────────── ────────────────────────────────────────
+   ban1            ban1.mp4  /  ban1.webm              Banded Clamshell
+   ban2            ban2.mp4  /  ban2.webm              Banded Standing Hip Abduction
+   ban3            ban3.mp4  /  ban3.webm              Banded Glute Bridge
+   ban4            ban4.mp4  /  ban4.webm              Banded Monster Walk
+   ban5            ban5.mp4  /  ban5.webm              Banded Pull-Apart
+   ban6            ban6.mp4  /  ban6.webm              Banded Face Pull
+   ban7            ban7.mp4  /  ban7.webm              Banded Romanian Deadlift
+   ban8            ban8.mp4  /  ban8.webm              Banded Lateral Walk — Low Position
+   ban9            ban9.mp4  /  ban9.webm              Banded Resisted Push-Up
+   ban10           ban10.mp4  /  ban10.webm            Banded Lateral Shuffle — Speed Resistance
+   ban11           ban11.mp4  /  ban11.webm            Banded Dive Initiation — Hip Load and Release
+   ban12           ban12.mp4  /  ban12.webm            Banded Overhead Reach — Aerial Claim Simulation
